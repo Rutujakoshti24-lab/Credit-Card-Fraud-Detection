@@ -70,6 +70,4 @@ Typical outcome on this dataset: Random Forest has the best PR-AUC and precision
 - Try SMOTE / undersampling (`imbalanced-learn`), XGBoost/LightGBM, or `GridSearchCV` on the Random Forest.
 - Add SHAP for explainability.
 
-## Resume line
 
-*Built a credit-card fraud detection system on 284K transactions (0.17% fraud) using Logistic Regression, Decision Tree and Random Forest with class-imbalance handling; evaluated with PR-AUC/recall and deployed as a Streamlit app.*
